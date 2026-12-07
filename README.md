@@ -12,7 +12,7 @@ The projects cover different areas of AWS infrastructure and Terraform, includin
 - Subnets and route tables
 - Internet and NAT gateways
 - IAM and access management
-- Compute resources, Databases and Storage
+- Compute resources, Databases and Storage.
 - DNS, Load balancing, Auto Scaling, Security groups and network access.
 - Multi-environment infrastructure.
 - Reusable Terraform modules, Remote Terraform state.
