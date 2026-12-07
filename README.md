@@ -16,7 +16,7 @@ The projects cover different areas of AWS infrastructure and Terraform, includin
 - DNS, Load balancing, Auto Scaling, Security groups and network access
 - Multi-environment infrastructure
 - Reusable Terraform modules, Remote Terraform state
-- Infrastructure automation
+- Infrastructure automation.
   
 ## Technologies
 
