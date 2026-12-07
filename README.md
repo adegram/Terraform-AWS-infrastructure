@@ -17,7 +17,7 @@ The projects cover different areas of AWS infrastructure and Terraform, includin
 - Multi-environment infrastructure
 - Reusable Terraform modules, Remote Terraform state
 - Infrastructure automation
-
+  
 ## Technologies
 
 - Terraform
